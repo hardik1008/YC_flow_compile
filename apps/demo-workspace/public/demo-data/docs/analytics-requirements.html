@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Product requirements for Northstar Voice account-level call analytics." />
+    <title>Account Analytics Requirements · Northstar Voice</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside>
+        <div class="company"><div class="company-mark">N</div><div><strong>Northstar Voice</strong><span>Knowledge base</span></div></div>
+        <span class="nav-label">Documents</span>
+        <nav aria-label="Knowledge base documents">
+          <a href="./index.html">All documents</a>
+          <a href="./q3-roadmap.html">Q3 roadmap</a>
+          <a href="./july-release-notes.html">July release notes</a>
+          <a href="./privacy-retention-policy.html">Privacy policy</a>
+          <a href="./analytics-requirements.html" aria-current="page">Product requirements</a>
+          <a href="./customer-migration-plan.html">Migration plan</a>
+        </nav>
+        <div class="synthetic-note"><strong>Synthetic test data</strong>No real company information appears here.</div>
+      </aside>
+      <main>
+        <header class="page-header">
+          <span class="eyebrow">Product requirements · ANA-101</span>
+          <h1>Account-level call analytics</h1>
+          <p class="lede">Initial product scope for customer-facing analytics and search.</p>
+          <div class="meta">Owner: Maya Chen, Product · Accepted July 18, 2026</div>
+        </header>
+        <article class="document">
+          <span class="status">Accepted requirements</span>
+          <section>
+            <h2>Goal</h2>
+            <p>
+              Give customer administrators a reliable account-level view of call
+              activity without requiring them to inspect individual transcripts.
+            </p>
+          </section>
+          <section>
+            <h2>Acceptance criteria</h2>
+            <ul>
+              <li>Aggregate usage and call duration metrics by account.</li>
+              <li>Provide sentiment and topic summaries.</li>
+              <li>Make analytics searchable by date range.</li>
+              <li>Support record-count verification during customer migration.</li>
+            </ul>
+          </section>
+          <section>
+            <h2>Explicit non-requirements</h2>
+            <p>
+              Raw transcript retention is not a product requirement. Implementations
+              must not introduce indefinite transcript storage merely to calculate
+              analytics. All persistence must follow the security team’s privacy and
+              retention policy.
+            </p>
+          </section>
+          <section>
+            <h2>Open question</h2>
+            <p>
+              The final dashboard export format is not defined for this release and
+              should not block the initial launch.
+            </p>
+          </section>
+        </article>
+      </main>
+    </div>
+  </body>
+</html>

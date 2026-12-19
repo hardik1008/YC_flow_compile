@@ -1,0 +1,22 @@
+{
+  "id": "trail-conditions",
+  "group": "Unrelated",
+  "label": "Trail conditions",
+  "eyebrow": "Unrelated page · noise control",
+  "title": "Cascade ridge trail conditions",
+  "description": "An unrelated page used to verify that compile rejects noise rather than summarizing whatever was open most recently.",
+  "sections": [
+    {
+      "heading": "Current conditions",
+      "body": "The upper ridge holds packed snow above eleven hundred metres. Traction devices are recommended in the early morning before the surface softens."
+    },
+    {
+      "heading": "Access",
+      "body": "The forest road is open to the second gate. Parking beyond the trailhead requires a seasonal permit that is available at the ranger station."
+    },
+    {
+      "heading": "Water",
+      "body": "The creek crossing at kilometre four is running high after recent rain. Expect a wet ford and plan an additional thirty minutes for the return."
+    }
+  ]
+}

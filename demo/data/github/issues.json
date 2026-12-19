@@ -1,0 +1,20 @@
+[
+  {
+    "number": 1,
+    "title": "Add account-level call analytics",
+    "labels": ["analytics", "product"],
+    "body": "Goal:\nProvide account-level usage, call duration, sentiment, and topic analytics.\n\nAcceptance criteria:\n- Aggregate metrics by account\n- Support sentiment and topic summaries\n- Make metrics searchable by date\n- Do not define raw transcript retention as a product requirement"
+  },
+  {
+    "number": 2,
+    "title": "Harden transcript privacy controls",
+    "labels": ["privacy", "security"],
+    "body": "Goal:\nEnsure transcript-derived analytics follow approved privacy behavior.\n\nAcceptance criteria:\n- Redact PII before persistence\n- Retain raw transcript data for no more than seven days\n- Derived aggregate metrics may be retained for thirty days\n- Add deletion-job coverage"
+  },
+  {
+    "number": 3,
+    "title": "Draft customer migration update",
+    "labels": ["customer", "communication"],
+    "body": "Goal:\nPrepare a customer-facing update after migration testing delays the launch."
+  }
+]

@@ -1,0 +1,9 @@
+.env
+.env.local
+.DS_Store
+.output/
+.wxt/
+dist/
+node_modules/
+coverage/
+*.log

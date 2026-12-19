@@ -1,0 +1,23 @@
+{
+  "id": "july-release-notes",
+  "group": "Artifacts",
+  "label": "July release notes",
+  "eyebrow": "Release notes · July 2026",
+  "title": "Northstar Voice — July release notes",
+  "description": "What is shipping now and what remains before customer migration.",
+  "sections": [
+    {
+      "heading": "Account analytics",
+      "body": "Usage, duration, sentiment, and topic summaries are complete for the initial release.",
+      "items": [
+        "Account-level metric aggregation",
+        "Date-filtered analytics search",
+        "Sentiment and topic summaries"
+      ]
+    },
+    {
+      "heading": "Migration readiness",
+      "body": "Data migration is not yet customer-ready. The team is validating record counts and retry behavior before the August 15 target."
+    }
+  ]
+}

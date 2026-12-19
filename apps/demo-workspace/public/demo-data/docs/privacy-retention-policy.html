@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Authoritative Northstar Voice transcript privacy and retention policy." />
+    <title>Transcript Privacy and Retention Policy · Northstar Voice</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside>
+        <div class="company"><div class="company-mark">N</div><div><strong>Northstar Voice</strong><span>Knowledge base</span></div></div>
+        <span class="nav-label">Documents</span>
+        <nav aria-label="Knowledge base documents">
+          <a href="./index.html">All documents</a>
+          <a href="./q3-roadmap.html">Q3 roadmap</a>
+          <a href="./july-release-notes.html">July release notes</a>
+          <a href="./privacy-retention-policy.html" aria-current="page">Privacy policy</a>
+          <a href="./analytics-requirements.html">Product requirements</a>
+          <a href="./customer-migration-plan.html">Migration plan</a>
+        </nav>
+        <div class="synthetic-note"><strong>Synthetic test data</strong>No real policy or company information appears here.</div>
+      </aside>
+      <main>
+        <header class="page-header">
+          <span class="eyebrow">Security policy · Version 2.1</span>
+          <h1>Transcript privacy and retention</h1>
+          <p class="lede">Mandatory handling requirements for transcript-derived analytics.</p>
+          <div class="meta">Owner: Priya Rao, Security · Approved July 21, 2026</div>
+        </header>
+        <article class="document">
+          <div class="notice">
+            This policy is authoritative for the initial account analytics release.
+            Product requirements and implementations must comply with these limits.
+          </div>
+          <section>
+            <h2>PII handling</h2>
+            <p>
+              Personally identifiable information must be redacted before any
+              transcript content is persisted. Unredacted transcript bodies must
+              not be written to the analytics database.
+            </p>
+          </section>
+          <section>
+            <h2>Retention limits</h2>
+            <div class="fact-grid">
+              <div class="fact"><strong>7 days maximum</strong><span>Temporary redacted transcript data used for debugging</span></div>
+              <div class="fact"><strong>30 days maximum</strong><span>Derived aggregate analytics metrics</span></div>
+            </div>
+            <p>
+              A scheduled deletion process must remove temporary transcript data
+              when its expiration time is reached. New persistence paths require
+              automated deletion-job coverage.
+            </p>
+          </section>
+          <section>
+            <h2>Implementation requirements</h2>
+            <ul>
+              <li>Call the approved PII redaction function before persistence.</li>
+              <li>Record an explicit expiration time for temporary transcript data.</li>
+              <li>Store derived metrics separately from temporary transcript content.</li>
+              <li>Include automated tests for expiration and deletion behavior.</li>
+            </ul>
+          </section>
+        </article>
+      </main>
+    </div>
+  </body>
+</html>

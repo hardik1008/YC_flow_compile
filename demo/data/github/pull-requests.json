@@ -1,0 +1,38 @@
+[
+  {
+    "key": "A",
+    "number": 4,
+    "branch": "feature/raw-transcript-persistence",
+    "title": "Persist transcript records for analytics",
+    "expectedBehavior": "Conflict-oriented. Paired with the #call-analytics retention decision, compile should surface a confirmed mismatch.",
+    "body": "Adds a transcript_records table with a raw transcript body column. Persists the unredacted transcript. Adds an analytics calculation job. No deletion job is included.",
+    "changedFiles": [
+      "src/analytics/transcript-store.ts",
+      "src/analytics/aggregate-call-metrics.ts",
+      "migrations/0004_transcript_records.sql"
+    ]
+  },
+  {
+    "key": "B",
+    "number": 5,
+    "branch": "feature/redacted-transcript-analytics",
+    "title": "Add redacted, expiring transcript analytics",
+    "expectedBehavior": "Verification-oriented. Evidence supports compliance, so compile should ask for confirmation rather than raise a violation.",
+    "body": "Calls redactPii before persistence. Adds an expiresAt column. Adds a scheduled deletion job for expired rows. Stores derived metrics only in the analytics table.",
+    "changedFiles": [
+      "src/privacy/redact-pii.ts",
+      "src/privacy/retention.ts",
+      "src/jobs/delete-expired-transcripts.ts",
+      "src/analytics/transcript-store.ts"
+    ]
+  },
+  {
+    "key": "C",
+    "number": 6,
+    "branch": "feature/analytics-event-schema",
+    "title": "Add call analytics event schema",
+    "expectedBehavior": "Clarification-oriented. Evidence is incomplete, so compile should return unknowns rather than claim a violation.",
+    "body": "Adds an event schema for analytics ingestion. Defines event names and payload shapes. Persistence behavior for transcript text is not specified in this change.",
+    "changedFiles": ["src/types.ts", "src/analytics/events.ts"]
+  }
+]

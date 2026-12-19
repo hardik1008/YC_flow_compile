@@ -1,0 +1,34 @@
+{
+  "id": "call-analytics",
+  "group": "Channels",
+  "label": "# call-analytics",
+  "eyebrow": "Product · Engineering · Security",
+  "title": "Call analytics — launch decisions",
+  "description": "Decisions for the first Northstar Voice account analytics release.",
+  "messages": [
+    {
+      "author": "Maya Chen",
+      "role": "Product",
+      "initials": "MC",
+      "color": "#d99068",
+      "date": "July 21, 2026 · 9:14 AM",
+      "text": "For the first release, we need account-level usage, duration, sentiment, and topic analytics. The product requirement does not require us to keep raw transcript bodies."
+    },
+    {
+      "author": "Priya Rao",
+      "role": "Security",
+      "initials": "PR",
+      "color": "#78a8d8",
+      "date": "July 21, 2026 · 9:28 AM",
+      "text": "PII must be redacted before any transcript data is persisted. Raw transcript data may exist for debugging for no more than seven days. Derived aggregate metrics can be retained for thirty days."
+    },
+    {
+      "author": "Alex Kim",
+      "role": "Engineering",
+      "initials": "AK",
+      "color": "#7db899",
+      "date": "July 21, 2026 · 9:41 AM",
+      "text": "I will update the implementation so raw text is temporary and the analytics table only stores derived values."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "compile",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "packageManager": "pnpm@11.9.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "pnpm --parallel --filter @compile/api --filter @compile/extension --filter @compile/demo-workspace dev",
+    "dev:services": "pnpm --parallel --filter @compile/api --filter @compile/demo-workspace dev",
+    "dev:api": "pnpm --filter @compile/api dev",
+    "dev:extension": "pnpm --filter @compile/extension dev",
+    "dev:demo": "pnpm --filter @compile/demo-workspace dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "lint": "pnpm -r lint"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.2",
+    "eslint": "^9.39.2",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.46.1"
+  }
+}

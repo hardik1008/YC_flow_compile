@@ -1,0 +1,26 @@
+{
+  "id": "sales-research",
+  "group": "Channels",
+  "label": "# sales-research",
+  "eyebrow": "Customer Success · Sales",
+  "title": "Target account discovery prep",
+  "description": "What we know before next week's first enterprise conversation.",
+  "messages": [
+    {
+      "author": "Jordan Lee",
+      "role": "Customer Success",
+      "initials": "JL",
+      "color": "#b39bdb",
+      "date": "July 23, 2026 · 11:03 AM",
+      "text": "We have an introductory call with the target account next week. We know they are hiring for data infrastructure roles, but we need a better view of current company priorities before the meeting."
+    },
+    {
+      "author": "Priya Rao",
+      "role": "Security",
+      "initials": "PR",
+      "color": "#78a8d8",
+      "date": "July 23, 2026 · 11:20 AM",
+      "text": "They asked about our retention posture on their intake form. Whatever we prepare should be able to state the seven-day raw transcript window accurately."
+    }
+  ]
+}

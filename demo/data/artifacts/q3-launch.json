@@ -1,0 +1,22 @@
+{
+  "id": "q3-roadmap",
+  "group": "Artifacts",
+  "label": "Q3 launch roadmap",
+  "eyebrow": "Roadmap · Updated July 22",
+  "title": "Q3 analytics launch roadmap",
+  "description": "Confirmed delivery status and the revised customer migration window.",
+  "sections": [
+    {
+      "heading": "Current status",
+      "body": "Core account-level analytics is feature complete. Migration verification remains in progress, with record-integrity tests still running."
+    },
+    {
+      "heading": "Timeline decision",
+      "body": "The customer migration moved from August 1 to August 15, 2026. The two-week change is approved and should be communicated as a quality and data-integrity decision."
+    },
+    {
+      "heading": "Communication constraints",
+      "body": "Do not promise that testing will finish early. Be clear about the new target and acknowledge the customer's concern about missing call records."
+    }
+  ]
+}
